@@ -12,9 +12,10 @@ Mỗi cây được nhập theo thứ tự **gốc, cây trái, cây phải**. D
 | 2 | [Tính chiều cao cây nhị phân](./Bai_2/readme.md) | [code.c](./Bai_2/code.c) |
 | 3 | [Xóa toàn bộ cây nhị phân](./Bai_3/readme.md) | [code.c](./Bai_3/code.c) |
 
-## Trung bình (2 bài)
+## Trung bình (3 bài)
 
 | Bài | Nội dung | Mã C |
 | --- | --- | --- |
 | 4 | [Duyệt cây theo thứ tự trung tự (Inorder)](./Bai_4/readme.md) | [code.c](./Bai_4/code.c) |
 | 5 | [Duyệt cây theo thứ tự tiền tự (Preorder)](./Bai_5/readme.md) | [code.c](./Bai_5/code.c) |
+| 6 | [Duyệt cây theo thứ tự hậu tự (Postorder)](./Bai_6/readme.md) | [code.c](./Bai_6/code.c) |
