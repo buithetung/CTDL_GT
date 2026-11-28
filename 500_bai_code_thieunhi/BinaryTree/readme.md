@@ -15,10 +15,11 @@ Mỗi cây được nhập theo thứ tự **gốc, cây trái, cây phải**. D
 | 9 | [Duyệt ngược từ tầng cuối lên gốc](./Bai_9/readme.md) | [code.c](./Bai_9/code.c) |
 | 11 | [In các nút nhìn thấy từ bên trái](./Bai_11/readme.md) | [code.c](./Bai_11/code.c) |
 
-## Trung bình (3 bài)
+## Trung bình (4 bài)
 
 | Bài | Nội dung | Mã C |
 | --- | --- | --- |
 | 4 | [Duyệt cây theo thứ tự trung tự (Inorder)](./Bai_4/readme.md) | [code.c](./Bai_4/code.c) |
 | 5 | [Duyệt cây theo thứ tự tiền tự (Preorder)](./Bai_5/readme.md) | [code.c](./Bai_5/code.c) |
 | 6 | [Duyệt cây theo thứ tự hậu tự (Postorder)](./Bai_6/readme.md) | [code.c](./Bai_6/code.c) |
+| 15 | [Kiểm tra cây nhị phân hoàn chỉnh](./Bai_15/readme.md) | [code.c](./Bai_15/code.c) |
