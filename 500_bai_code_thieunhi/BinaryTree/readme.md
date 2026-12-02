@@ -4,7 +4,7 @@ Các thư mục giữ số thứ tự của đề gốc. Chọn tên bài để 
 
 Mỗi cây được nhập theo thứ tự **gốc, cây trái, cây phải**. Dấu `#` biểu thị một nhánh rỗng. Ví dụ `2 1 # # 3 # #` biểu diễn gốc 2 có con trái 1 và con phải 3.
 
-## Dễ (6 bài)
+## Dễ (7 bài)
 
 | Bài | Nội dung | Mã C |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ Mỗi cây được nhập theo thứ tự **gốc, cây trái, cây phải**. D
 | 7 | [Duyệt cây theo từng tầng](./Bai_7/readme.md) | [code.c](./Bai_7/code.c) |
 | 9 | [Duyệt ngược từ tầng cuối lên gốc](./Bai_9/readme.md) | [code.c](./Bai_9/code.c) |
 | 11 | [In các nút nhìn thấy từ bên trái](./Bai_11/readme.md) | [code.c](./Bai_11/code.c) |
+| 18 | [Chuyển cây nhị phân thành cây tổng tại chỗ](./Bai_18/readme.md) | [code.c](./Bai_18/code.c) |
 
 ## Trung bình (4 bài)
 
