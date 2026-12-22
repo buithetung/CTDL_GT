@@ -21,7 +21,7 @@ Mỗi cây được nhập theo thứ tự **gốc, cây trái, cây phải**. D
 | 27 | [In mọi đường đi từ gốc đến lá](./Bai_27/readme.md) | [code.c](./Bai_27/code.c) |
 | 34 | [In các nút ở hai đầu mỗi tầng](./Bai_34/readme.md) | [code.c](./Bai_34/code.c) |
 
-## Trung bình (5 bài)
+## Trung bình (6 bài)
 
 | Bài | Nội dung | Mã C |
 | --- | --- | --- |
@@ -30,3 +30,4 @@ Mỗi cây được nhập theo thứ tự **gốc, cây trái, cây phải**. D
 | 6 | [Duyệt cây theo thứ tự hậu tự (Postorder)](./Bai_6/readme.md) | [code.c](./Bai_6/code.c) |
 | 15 | [Kiểm tra cây nhị phân hoàn chỉnh](./Bai_15/readme.md) | [code.c](./Bai_15/code.c) |
 | 19 | [Kiểm tra tính chất cây tổng](./Bai_19/readme.md) | [code.c](./Bai_19/code.c) |
+| 40 | [Kiểm tra cây nhị phân cân bằng chiều cao](./Bai_40/readme.md) | [code.c](./Bai_40/code.c) |
